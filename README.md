@@ -38,32 +38,6 @@ the client, PostgreSQL persistence, and strict TypeScript throughout.
 - **Shared**: deterministic movement (`stepWorldEntity`), A* pathfinding, pure combat/loot/trading/crafting math
 - **Infra**: Docker Compose (postgres + redis), GitHub Actions CI
 
-## Quick start
-
-```bash
-git clone git@github.com:slopworld-mmorpg/slopworld.git
-cd slopworld
-npm install
-npm run dev        # http://localhost:2567
-```
-
-For PostgreSQL end to end:
-
-```bash
-npm run dev:all    # docker compose up (postgres, redis) + migrate + dev server
-```
-
-See the [getting started guide](https://github.com/slopworld-mmorpg/slopworld/blob/master/docs/getting-started.md)
-for controls, Docker setup and environment variables.
-
-## Contributing
-
-- English only, everywhere: chat, code, commits, docs, UI copy
-- Conventional Commits: `feat(scope): ...`, `fix(scope): ...`
-- Branches: `feature/...`, `fix/...`, `docs/...`, `refactor/...`
-- Green gates before review: `npm run typecheck`, `npm test`, `npm run lint`
-- PRs welcome; the user merges. See `AGENTS.md` in the repo for full rules.
-
 ## License
 
 MIT. See [LICENSE](https://github.com/slopworld-mmorpg/slopworld/blob/master/LICENSE).
