@@ -21,22 +21,11 @@ SlopWorld is a persistent browser MMORPG inspired by the classic era of
 Ragnarok Online, MU Online and Tibia, with an original world, art and
 mechanics. It runs entirely in the browser: no client install, no launcher.
 
-The stack is Colyseus 0.18 authoritative rooms (fixed 30 Hz timestep, client
-prediction, lag compensation) on the server, PixiJS 8 isometric rendering on
-the client, PostgreSQL persistence, and strict TypeScript throughout.
-
 ## Projects
 
 | Repository | Description | Visibility |
 |---|---|---|
 | [slopworld](https://github.com/slopworld-mmorpg/slopworld) | The game: server, client, assets, docs | Private |
-
-## Tech stack
-
-- **Server**: Node.js 24+, Colyseus 0.18, Express, PostgreSQL 16 (or JSON file backend), Redis (optional, multi-process presence)
-- **Client**: PixiJS 8, TypeScript strict, Vite
-- **Shared**: deterministic movement (`stepWorldEntity`), A* pathfinding, pure combat/loot/trading/crafting math
-- **Infra**: Docker Compose (postgres + redis), GitHub Actions CI
 
 ## License
 
