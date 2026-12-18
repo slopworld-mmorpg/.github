@@ -8,7 +8,7 @@
   </p>
 
   <p>
-    <a href="https://slopworld.dyallab.com.ar">play the game</a> ·
+    <a href="https://slopworld.dyallab.com.ar">Play the game</a> ·
     <a href="https://github.com/slopworld-mmorpg/slopworld/blob/master/docs/getting-started.md">Getting started</a> ·
     <a href="https://github.com/slopworld-mmorpg/slopworld/blob/master/docs/gameplay.md">Gameplay</a> ·
     <a href="https://github.com/slopworld-mmorpg/slopworld/blob/master/docs/architecture.md">Architecture</a>
