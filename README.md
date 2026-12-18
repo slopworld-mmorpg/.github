@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/slopworld-mmorpg/slopworld/master/public/assets/ui/slopworld-crest.png" alt="SlopWorld crest" width="160" />
+  <img src="https://raw.githubusercontent.com/slopworld-mmorpg/.github/main/assets/ui/slopworld-crest.png" alt="SlopWorld crest" width="160" />
 
   <h1>SlopWorld MMORPG</h1>
 
